@@ -80,7 +80,7 @@ Full-year results across all sites and departments:
 
 ### Workforce Overview
 
-![Personnel Costs dashboard](assets/powerbi_project_screenshot_1.jpg)
+![Workforce Overview dashboard](assets/powerbi_project_screenshot_1.jpg)
 
 ## Author
 
