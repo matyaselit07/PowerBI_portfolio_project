@@ -74,7 +74,13 @@ Full-year results across all sites and departments:
 
 ## Screenshots
 
-![Screenshot](assets/powerbi_project_screenshot.jpg)
+### Personnel Costs
+
+![Personnel Costs dashboard](assets/powerbi_project_screenshot.jpg)
+
+### Workforce Overview
+
+![Personnel Costs dashboard](assets/powerbi_project_screenshot_1.jpg)
 
 ## Author
 
